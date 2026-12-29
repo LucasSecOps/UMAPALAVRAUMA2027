@@ -1,0 +1,100 @@
+[debug] [2026-12-29T22:46:05.554Z] ----------------------------------------------------------------------
+[debug] [2026-12-29T22:46:05.558Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Lucas\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-12-29T22:46:05.558Z] CLI Version:   16.0.1
+[debug] [2026-12-29T22:46:05.558Z] Platform:      win32
+[debug] [2026-12-29T22:46:05.558Z] Node Version:  v24.20.0
+[debug] [2026-12-29T22:46:05.558Z] Detected Agent: unknown
+[debug] [2026-12-29T22:46:05.559Z] Time:          Tue Dec 29 2026 19:46:05 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2026-12-29T22:46:05.559Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Lucas\OneDrive\Desktop\uma-palavra-firebase (1)
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-12-29T22:46:08.180Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-29T22:46:08.181Z] > authorizing via signed-in user (lucas.silvadossantos321@gmail.com)
+[debug] [2026-12-29T22:46:08.200Z] Checked if tokens are valid: true, expires at: 1798587597621
+[debug] [2026-12-29T22:46:08.200Z] Checked if tokens are valid: true, expires at: 1798587597621
+[debug] [2026-12-29T22:46:08.202Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027 [none]
+[debug] [2026-12-29T22:46:08.202Z] >>> [apiv2][(partial)header] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027  x-goog-user-project=uma-palvra-----uma2027
+[debug] [2026-12-29T22:46:09.115Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027 200
+[debug] [2026-12-29T22:46:09.118Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027 {"projectId":"uma-palvra-----uma2027","projectNumber":"457999008754","displayName":"UMA PALVRA     UMA2027","name":"projects/uma-palvra-----uma2027","resources":{"hostingSite":"uma-palvra-----uma2027"},"state":"ACTIVE","etag":"1_3c93d1fd-af89-4a72-a94b-864bf48b9b5e"}
+[info] i  Using project uma-palvra-----uma2027 (UMA PALVRA     UMA2027) . 
+[info] 
+=== Hosting Setup
+[debug] [2026-12-29T22:46:09.156Z] Checked if tokens are valid: true, expires at: 1798587597621
+[debug] [2026-12-29T22:46:09.156Z] Checked if tokens are valid: true, expires at: 1798587597621
+[debug] [2026-12-29T22:46:09.156Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027 [none]
+[debug] [2026-12-29T22:46:09.156Z] >>> [apiv2][(partial)header] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027  x-goog-user-project=uma-palvra-----uma2027
+[debug] [2026-12-29T22:46:09.538Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027 200
+[debug] [2026-12-29T22:46:09.538Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/uma-palvra-----uma2027 {"projectId":"uma-palvra-----uma2027","projectNumber":"457999008754","displayName":"UMA PALVRA     UMA2027","name":"projects/uma-palvra-----uma2027","resources":{"hostingSite":"uma-palvra-----uma2027"},"state":"ACTIVE","etag":"1_3c93d1fd-af89-4a72-a94b-864bf48b9b5e"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Detected a .git folder at C:\Users\Lucas\OneDrive 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=881587719&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-12-29T22:46:17.973Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2026-12-29T22:46:17.973Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2026-12-29T22:46:18.569Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2026-12-29T22:46:18.570Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2026-12-29T22:46:18.580Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2026-12-29T22:46:19.117Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2026-12-29T22:46:19.117Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"LucasSecOps","id":223375631,"node_id":"U_kgDODVBxDw","avatar_url":"https://avatars.githubusercontent.com/u/223375631?v=4","gravatar_id":"","url":"https://api.github.com/users/LucasSecOps","html_url":"https://github.com/LucasSecOps","followers_url":"https://api.github.com/users/LucasSecOps/followers","following_url":"https://api.github.com/users/LucasSecOps/following{/other_user}","gists_url":"https://api.github.com/users/LucasSecOps/gists{/gist_id}","starred_url":"https://api.github.com/users/LucasSecOps/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/LucasSecOps/subscriptions","organizations_url":"https://api.github.com/users/LucasSecOps/orgs","repos_url":"https://api.github.com/users/LucasSecOps/repos","events_url":"https://api.github.com/users/LucasSecOps/events{/privacy}","received_events_url":"https://api.github.com/users/LucasSecOps/received_events","type":"User","user_view_type":"private","site_admin":false,"name":"Lucas Santos","company":null,"blog":"","location":null,"email":null,"hireable":null,"bio":"Estudante  de\r\nAnálise e Desenvolvimento de Sistemas, Faculdade Mackenzie \r\n\r\nand\r\n\r\nSegurança da Informação, Faculdade Fatec Santana de Parnaíba.\r\n","twitter_username":null,"notification_email":null,"public_repos":4,"public_gists":0,"followers":0,"following":0,"created_at":"2025-07-28T23:13:17Z","updated_at":"2026-12-29T15:12:17Z","private_gists":0,"total_private_repos":0,"owned_private_repos":0,"disk_usage":95,"collaborators":0,"two_factor_authentication":true,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as LucasSecOps 
+[info] 
+[debug] [2026-12-29T22:47:07.974Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2026-12-29T22:47:08.507Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2026-12-29T22:47:08.507Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-12-29T22:47:08.641Z] >>> [apiv2][query] GET https://api.github.com/repos//actions/secrets/public-key type=owner
+[debug] [2026-12-29T22:47:08.926Z] <<< [apiv2][status] GET https://api.github.com/repos//actions/secrets/public-key 404
+[debug] [2026-12-29T22:47:08.926Z] <<< [apiv2][body] GET https://api.github.com/repos//actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
+[debug] [2026-12-29T22:47:11.589Z] >>> [apiv2][query] GET https://api.github.com/repos/user/actions/secrets/public-key type=owner
+[debug] [2026-12-29T22:47:11.763Z] <<< [apiv2][status] GET https://api.github.com/repos/user/actions/secrets/public-key 404
+[debug] [2026-12-29T22:47:11.763Z] <<< [apiv2][body] GET https://api.github.com/repos/user/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 

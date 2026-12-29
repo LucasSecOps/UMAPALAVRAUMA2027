@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function logado() { return request.auth != null; }
+    // TROQUE pelos e-mails Google dos líderes (em minúsculas)
+    function lider() { return logado() && request.auth.token.email in ['lider1@gmail.com', 'lider2@gmail.com']; }
+
+    match /config/{id} { allow read: if logado(); allow write: if lider(); }
+    match /pts/{id}    { allow read: if logado(); allow write: if lider(); }
+    match /prog/{uid}  { allow read: if logado(); allow write: if logado() && (request.auth.uid == uid || lider()); }
+    match /posts/{uid} { allow read: if logado(); allow write: if logado() && (request.auth.uid == uid || lider()); }
+  }
+}

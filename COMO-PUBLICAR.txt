@@ -1,0 +1,10 @@
+COMO COLOCAR NO AR (faça num computador)
+
+1. Entre em console.firebase.google.com e crie um projeto (plano gratuito Spark).
+2. Authentication > Método de login > ative "Google".
+3. Firestore Database > Criar banco de dados > modo de produção.
+4. Aba "Regras": cole o conteúdo de regras-firestore.txt, troque os e-mails dos líderes e publique.
+5. Configurações do projeto > Seus apps > Web (</>): copie os valores para firebase-config.js.
+6. Extraia o zip. Em app.netlify.com/drop, arraste a pasta "site" (crie uma conta para o site não expirar).
+7. Copie o endereço gerado (ex.: nome.netlify.app) e adicione em Authentication > Configurações > Domínios autorizados.
+8. Abra o site, entre com Google, vá em "Líderes" e troque o usuário e a senha padrão.
